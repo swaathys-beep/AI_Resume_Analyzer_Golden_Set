@@ -1,0 +1,16 @@
+MORGAN TAYLOR
+Cybersecurity Analyst
+
+SUMMARY
+Cybersecurity analyst with 4 years of experience.
+
+SKILLS
+Network Security, Linux, Python, SIEM, Risk Assessment.
+
+EXPERIENCE
+Worked at SecureNet Technologies.
+Monitored security alerts and investigated incidents.
+Performed vulnerability assessments.
+
+EDUCATION
+Bachelor of Computer Science, 2021.

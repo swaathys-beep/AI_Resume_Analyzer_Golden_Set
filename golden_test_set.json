@@ -1,0 +1,71 @@
+  {
+  "job_title": "Python Developer",
+  "job_description": "We are looking for a Python Developer with experience in building and maintaining scalable applications. Required skills include Python, SQL, REST API development, Django or FastAPI, Git, HTML, and CSS. Preferred skills include Docker, AWS or other cloud platforms, JavaScript, Machine Learning, and Data Analysis. Responsibilities include developing Python applications, building APIs, working with databases, writing maintainable code, debugging, and improving application performance. Preferred experience is 2-5 years.",
+  "required_skills": [
+    "Python",
+    "SQL",
+    "REST APIs",
+    "Django or FastAPI",
+    "Git",
+    "HTML",
+    "CSS"
+  ],
+  "resumes": [
+    {
+      "filename": "resume_01.pdf",
+      "candidate_name": "ALEX MORGAN",
+      "expected_matched_skills": ["Python", "SQL", "REST APIs", "Django or FastAPI", "Git", "HTML", "CSS"],
+      "expected_missing_skills": [],
+      "expected_preferred_matches": []
+    },
+    {
+      "filename": "resume_02.pdf",
+      "candidate_name": "JAMIE WILSON",
+      "expected_matched_skills": ["Python", "SQL"],
+      "expected_missing_skills": ["REST APIs", "Django or FastAPI", "Git", "HTML", "CSS"],
+      "expected_preferred_matches": ["Data Analysis"]
+    },
+    {
+      "filename": "resume_03.pdf",
+      "candidate_name": "Taylor Smith",
+      "expected_matched_skills": ["Python"],
+      "expected_missing_skills": ["SQL", "REST APIs", "Django or FastAPI", "Git", "HTML", "CSS"],
+      "expected_preferred_matches": ["Machine Learning"]
+    },
+    {
+      "filename": "resume_04.pdf",
+      "candidate_name": "JORDAN LEE",
+      "expected_matched_skills": ["Git", "HTML", "CSS"],
+      "expected_missing_skills": ["Python", "SQL", "REST APIs", "Django or FastAPI"],
+      "expected_preferred_matches": ["JavaScript"]
+    },
+    {
+      "filename": "resume_05.txt",
+      "candidate_name": "Casey Brown",
+      "expected_matched_skills": ["Python", "SQL"],
+      "expected_missing_skills": ["REST APIs", "Django or FastAPI", "Git", "HTML", "CSS"],
+      "expected_preferred_matches": ["Docker", "AWS"]
+    },
+    {
+      "filename": "resume_06.txt",
+      "candidate_name": "RILEY DAVIS",
+      "expected_matched_skills": ["SQL"],
+      "expected_missing_skills": ["Python", "REST APIs", "Django or FastAPI", "Git", "HTML", "CSS"],
+      "expected_preferred_matches": []
+    },
+    {
+      "filename": "resume_07.txt",
+      "candidate_name": "Morgan Taylor",
+      "expected_matched_skills": ["Python"],
+      "expected_missing_skills": ["SQL", "REST APIs", "Django or FastAPI", "Git", "HTML", "CSS"],
+      "expected_preferred_matches": []
+    },
+    {
+      "filename": "resume_08.txt",
+      "candidate_name": "DREW MARTIN",
+      "expected_matched_skills": [],
+      "expected_missing_skills": ["Python", "SQL", "REST APIs", "Django or FastAPI", "Git", "HTML", "CSS"],
+      "expected_preferred_matches": ["Docker", "AWS"]
+    }
+  ]
+}

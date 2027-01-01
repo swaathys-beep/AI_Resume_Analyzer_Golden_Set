@@ -1,0 +1,9 @@
+filename,candidate_name,predicted_candidate,expected_skills,predicted_skills,precision,recall,f1_score
+resume_01.pdf,ALEX MORGAN,Alec Morgan,"Python, SQL, REST APIs, Django or FastAPI, Git, HTML, CSS","Python, Java, SQL, Django, REST APIs, Git, HTML, CSS",0.75,0.8571,0.8
+resume_02.pdf,JAMIE WILSON,Jamie Wilson,"Python, SQL","Python, SQL, Excel, Power BI, Tableau, Statistics",0.3333,1.0,0.5
+resume_03.pdf,Taylor Smith,Taylor Smith,Python,"Python, PyTorch, TensorFlow, Scikit-learn, NLP, Deep Learning",0.1667,1.0,0.2857
+resume_04.pdf,JORDAN LEE,Jordan Lee,"Git, HTML, CSS","JavaScript, React, HTML, CSS, TypeScript, Git",0.5,1.0,0.6667
+resume_05.txt,Casey Brown,Casey Brown,"Python, SQL","Python, Java, PostgreSQL, MongoDB, Docker, AWS",0.1667,0.5,0.25
+resume_06.txt,RILEY DAVIS,RILEY DAVIS,SQL,SQL,1.0,1.0,1.0
+resume_07.txt,Morgan Taylor,Morgan Taylor,Python,Python,1.0,1.0,1.0
+resume_08.txt,DREW MARTIN,Drew Martin,,,0,0,0
